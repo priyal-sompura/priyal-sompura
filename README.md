@@ -24,7 +24,7 @@
 $ cat about.txt
 name       : Priyal Sompura
 focus      : Data Science, Analytics & Automated ETL Pipelines
-building   : Healthcare, Mobility & Retail SQL Analytics Pipelines
+building   : Banking Risk, Healthcare & Urban Mobility Analytics Pipelines
 learning   : Apache Airflow, Cloud Data Engineering & Machine Learning
 ask me     : SQL (MySQL, PostgreSQL), Python (Pandas, NumPy), Power BI & ETL
 fun fact   : Ranked 2nd in SQL & Power BI; loves turning messy data into clean schemas
@@ -49,37 +49,39 @@ fun fact   : Ranked 2nd in SQL & Power BI; loves turning messy data into clean s
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/priyal-sompura/nfhs-survey-nutrition-analysis">🔷 nfhs-survey-nutrition-analysis</a></h3>
+      <h3><a href="https://github.com/priyal-sompura/loan-portfolio-risk-analysis">🔷 loan-portfolio-risk-analysis</a></h3>
+      Credit risk exposure platform & automated Docker Airflow ETL monitoring delinquency and capital health.<br/><br/>
+      <img src="https://img.shields.io/badge/Python-39D0F0?style=flat-square&logoColor=black" />
+      <img src="https://img.shields.io/badge/PostgreSQL-7EE787?style=flat-square&logoColor=black" />
+      <img src="https://img.shields.io/badge/Airflow-FFA657?style=flat-square&logoColor=black" />
+      <img src="https://img.shields.io/badge/Power_BI-FF7BD5?style=flat-square&logoColor=black" />
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/priyal-sompura/nfhs-survey-nutrition-analysis">🔶 nfhs-survey-nutrition-analysis</a></h3>
       Multi-dataset pipeline on child malnutrition, infrastructure gaps, and PM-JAY claim settlement ratios.<br/><br/>
       <img src="https://img.shields.io/badge/Python-39D0F0?style=flat-square&logoColor=black" />
       <img src="https://img.shields.io/badge/MySQL-7EE787?style=flat-square&logoColor=black" />
       <img src="https://img.shields.io/badge/Power_BI-FFA657?style=flat-square&logoColor=black" />
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/priyal-sompura/airbnb-nyc-market-analysis">🔶 airbnb-nyc-market-analysis</a></h3>
+      <h3><a href="https://github.com/priyal-sompura/airbnb-nyc-market-analysis">🟣 airbnb-nyc-market-analysis</a></h3>
       NYC lodging pricing analytics and commercial multi-property host detection using window functions and CTEs.<br/><br/>
-      <img src="https://img.shields.io/badge/SQL-FFA657?style=flat-square&logoColor=black" />
-      <img src="https://img.shields.io/badge/MySQL_8.0-FF7BD5?style=flat-square&logoColor=black" />
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/priyal-sompura/amazon-supermarket-sales">🟣 amazon-supermarket-sales</a></h3>
-      Supermarket retail performance analytics, customer loyalty segmentation, and peak shopping hour trends.<br/><br/>
       <img src="https://img.shields.io/badge/SQL-D2A8FF?style=flat-square&logoColor=black" />
-      <img src="https://img.shields.io/badge/Analytics-39D0F0?style=flat-square&logoColor=black" />
+      <img src="https://img.shields.io/badge/MySQL_8.0-39D0F0?style=flat-square&logoColor=black" />
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/priyal-sompura/mumbai-smart-transit">🔷 mumbai-smart-transit</a></h3>
-      Normalized 7-table architecture and stored procedures analyzing Mumbai metro and bus network logistics.<br/><br/>
+      <h3><a href="https://github.com/priyal-sompura/amazon-supermarket-sales">🔷 amazon-supermarket-sales</a></h3>
+      Supermarket retail performance analytics, customer loyalty segmentation, and peak shopping hour trends.<br/><br/>
       <img src="https://img.shields.io/badge/SQL-39D0F0?style=flat-square&logoColor=black" />
-      <img src="https://img.shields.io/badge/Stored_Procedures-7EE787?style=flat-square&logoColor=black" />
+      <img src="https://img.shields.io/badge/Analytics-7EE787?style=flat-square&logoColor=black" />
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/priyal-sompura/music-streaming-events">🔶 music-streaming-events</a></h3>
-      Clickstream event analytics modeling 8,000+ logs, session durations, and user playback behavior.<br/><br/>
+      <h3><a href="https://github.com/priyal-sompura/mumbai-smart-transit">🔶 mumbai-smart-transit</a></h3>
+      Normalized 7-table architecture and stored procedures analyzing Mumbai metro and bus network logistics.<br/><br/>
       <img src="https://img.shields.io/badge/SQL-FFA657?style=flat-square&logoColor=black" />
-      <img src="https://img.shields.io/badge/Event_Analytics-FF7BD5?style=flat-square&logoColor=black" />
+      <img src="https://img.shields.io/badge/Stored_Procedures-FF7BD5?style=flat-square&logoColor=black" />
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/priyal-sompura/smart-city-transport-optimization">🟣 smart-city-transport-optimization</a></h3>
