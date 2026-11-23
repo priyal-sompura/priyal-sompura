@@ -3,7 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=39D0F0&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Priyal+Sompura+%F0%9F%91%8B;Turning+raw+data+into+decisions.;Building+automated+ETL+pipelines.;SQL+%C2%B7+Python+%C2%B7+Airflow+%C2%B7+Power+BI." alt="Typing intro" />
 
 <p>
-  <img src="https://img.shields.io/badge/ROLE-DATA_SCIENCE_&_ANALYTICS-39D0F0?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/ROLE-DATA_SCIENCE_&_ENGINEER-39D0F0?style=for-the-badge&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/BASED_IN-AHMEDABAD-FF7BD5?style=for-the-badge&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-7EE787?style=for-the-badge&labelColor=0d1117" />
 </p>
