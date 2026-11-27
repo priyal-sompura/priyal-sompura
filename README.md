@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/priyal-sompura"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:priyalmsompura143@gmail.com"><img src="https://img.shields.io/badge/Email-FF7BD5?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:priyalmsompura@gmail.com"><img src="https://img.shields.io/badge/Email-FF7BD5?style=flat-square&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/priyal-sompura?tab=repositories"><img src="https://img.shields.io/badge/Repositories-39D0F0?style=flat-square&logo=github&logoColor=black" /></a>
 </p>
 
@@ -65,7 +65,7 @@ fun fact   : Ranked 2nd in SQL & Power BI; loves turning messy data into clean s
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/priyal-sompura/airbnb-nyc-market-analysis">🟣 airbnb-nyc-market-analysis</a></h3>
-      NYC lodging pricing analytics and commercial multi-property host detection using window functions and CTEs.<br/><br/>
+      NYC lodging pricing analytics and commercial multi-property host detection using self-joins and subqueries.<br/><br/>
       <img src="https://img.shields.io/badge/SQL-D2A8FF?style=flat-square&logoColor=black" />
       <img src="https://img.shields.io/badge/MySQL_8.0-39D0F0?style=flat-square&logoColor=black" />
     </td>
@@ -76,18 +76,6 @@ fun fact   : Ranked 2nd in SQL & Power BI; loves turning messy data into clean s
       Supermarket retail performance analytics, customer loyalty segmentation, and peak shopping hour trends.<br/><br/>
       <img src="https://img.shields.io/badge/SQL-39D0F0?style=flat-square&logoColor=black" />
       <img src="https://img.shields.io/badge/Analytics-7EE787?style=flat-square&logoColor=black" />
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/priyal-sompura/mumbai-smart-transit">🔶 mumbai-smart-transit</a></h3>
-      Normalized 7-table architecture and stored procedures analyzing Mumbai metro and bus network logistics.<br/><br/>
-      <img src="https://img.shields.io/badge/SQL-FFA657?style=flat-square&logoColor=black" />
-      <img src="https://img.shields.io/badge/Stored_Procedures-FF7BD5?style=flat-square&logoColor=black" />
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/priyal-sompura/smart-city-transport-optimization">🟣 smart-city-transport-optimization</a></h3>
-      Urban traffic telemetry and smart card payment analysis designed to eliminate peak congestion bottlenecks.<br/><br/>
-      <img src="https://img.shields.io/badge/SQL-D2A8FF?style=flat-square&logoColor=black" />
-      <img src="https://img.shields.io/badge/Time_Series-39D0F0?style=flat-square&logoColor=black" />
     </td>
   </tr>
 </table>
